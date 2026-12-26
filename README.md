@@ -2,6 +2,8 @@
 
 I build software to explore what happens between a request and a response. How does a model pick the next token? Why does one document rank above another? What happens to a write when a server crashes?
 
+<img width="100%" src="./assets/activity.svg" alt="GitHub activity over 365 days, including contributions, public repositories, active days and streaks" />
+
 ## ⚡ Projects
 
 ### [TensorForge](https://github.com/mohammadbharmal36-oss/Tensorforge)  ·  GPT-2 on a CPU
