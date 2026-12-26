@@ -1,152 +1,37 @@
-<div align="center">
+<img width="100%" src="./assets/banner.svg" alt="Mohammad Bharmal · C++ systems, search and machine learning" />
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=mohammadbharmal36-oss&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Mohammad Bharmal profile banner" />
+I build software to explore what happens between a request and a response. How does a model pick the next token? Why does one document rank above another? What happens to a write when a server crashes?
 
-<br/>
+## ⚡ Projects
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20C%2B%2B%20%C2%B7%20TypeScript%20%C2%B7%20HTML;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+### [TensorForge](https://github.com/mohammadbharmal36-oss/Tensorforge)  ·  GPT-2 on a CPU
 
-<br/>
+I implemented GPT-2’s forward pass in C++20, exposed it to Python, and streamed the output to a browser. You can run the 124M-parameter model without a GPU.
 
-<a href="https://github.com/mohammadbharmal36-oss"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
+**[Open the playground ↗](https://tensorforge-bharmal.vercel.app/)** &nbsp; · &nbsp; Try `The first computer was built to` at temperature zero, then turn it up and compare the endings.
 
-<br/><br/>
+### [AsterIndex](https://github.com/mohammadbharmal36-oss/asterindex)  ·  Search with citations
 
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/1_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="1 followers" />
+A search lab where you can compare keyword matching and semantic search on the same documents. Follow the citations in each generated answer back to the source.
 
-</div>
+**[Run a sample search ↗](https://asterindex.vercel.app/?q=how+do+spiders+visit+websites&mode=rerank)** &nbsp; · &nbsp; Switch ranking modes and see which pages move up.
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+### [Distributed Key-Value Store](https://github.com/mohammadbharmal36-oss/Distributed-KV-store)  ·  Storage and replication
 
-## ⚡ whoami
+I built this C++20 project to study how databases recover from crashes and coordinate writes across machines. It includes a write-ahead log, snapshots, primary–replica replication, and a Raft cluster mode.
 
-```typescript
-const mohammadbharmal36_oss: Developer = {
-  name:      "Mohammad Bharmal",
-  role:      "Frontend or full-stack engineer",
-  location:  "Building from the open web",
-  currently: "building in public",
-  stack:     ["C++", "TypeScript", "HTML", "Python", "JavaScript", "CSS"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-};
-```
+**[Explore the implementation →](https://github.com/mohammadbharmal36-oss/Distributed-KV-store#readme)** &nbsp; · &nbsp; Runs on Linux and WSL2.
 
-> Frontend or full-stack engineer
-> 
-> **Collaborations welcome when they are meaningful 🤝**
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## ⚔️ Tech Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp%2Ctypescript%2Chtml%2Cpython%2Cjavascript%2Ccss&perline=8&theme=dark" alt="Tech stack" />
-
-<br/><br/>
-
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
-
-<img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=for-the-badge&amp;labelColor=0d1117" alt="C++" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🌌 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**minisearch**
-
-A featured build from this profile.
-
-`C++` · `1 stars`
-
-<a href="https://github.com/mohammadbharmal36-oss/minisearch"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**sikshasetu-ai**
-
-A featured build from this profile.
-
-`TypeScript` · `0 stars`
-
-<a href="https://github.com/mohammadbharmal36-oss/sikshasetu-ai"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Leetcode**
-
-This repository is managed by LeetPush extension: https://github.com/LeetPushExtension/LeetPush
-
-`C++` · `0 stars`
-
-<a href="https://github.com/mohammadbharmal36-oss/Leetcode"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**mohammadbharmal36-oss**
-
-A featured build from this profile.
-
-`Open source` · `0 stars`
-
-<a href="https://github.com/mohammadbharmal36-oss/mohammadbharmal36-oss"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-</table>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/stats?username=mohammadbharmal36-oss&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
-
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=mohammadbharmal36-oss&theme=neon&style=aura" width="100%" alt="Contribution activity" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+---
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mohammadbharmal36-oss&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281568476%3Fu%3D60cd86c5ba9be972b4f14cdbe0422d653cd0aab8%26v%3D4" alt="mohammadbharmal36-oss heatmap visual" />
+  <strong>Tools I use</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&amp;theme=dark" alt="C++, Python, TypeScript, JavaScript, HTML and CSS" width="290"/>
 </p>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🏆 Beyond the Code
-
-* 🧠 **Profile signal:** 322 contributions in the last year
-* 🚀 **Builder energy:** 4 public repositories
-* ⭐ **Community signal:** 1 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mohammadbharmal36-oss&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<div align="center">
-
-## 🤝 Let's Build Something Meaningful
-
-I build useful software and enjoy turning ambitious ideas into working products.
-
-<a href="https://github.com/mohammadbharmal36-oss"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
-
-<br/><br/>
-
-***⭐ From [Mohammad Bharmal](https://github.com/mohammadbharmal36-oss) · built with code, AI & a little chaos 😈***
-
-</div>
+<p align="center">
+  Interested in inference, search, or distributed systems? I’d love to compare notes.<br/>
+  <a href="https://github.com/mohammadbharmal36-oss?tab=repositories">All repositories</a> &nbsp; · &nbsp;
+  <a href="https://github.com/mohammadbharmal36-oss/Leetcode">My C++ solutions</a> &nbsp; · &nbsp;
+  <a href="https://github.com/mohammadbharmal36-oss/Tensorforge/issues">Discuss TensorForge</a>
+</p>
