@@ -4,25 +4,19 @@ I build software to explore what happens between a request and a response. How d
 
 <img width="100%" src="./assets/activity.svg" alt="GitHub activity over 365 days, including contributions, public repositories, active days and streaks" />
 
-## ⚡ Projects
+## ⚡ Featured projects
 
-### [TensorForge](https://github.com/mohammadbharmal36-oss/Tensorforge)  ·  GPT-2 on a CPU
+<a href="https://github.com/mohammadbharmal36-oss/Tensorforge"><img width="100%" src="./assets/tensorforge.svg" alt="TensorForge — Run GPT-2 on a CPU and stream tokens to a browser." /></a>
 
-I implemented GPT-2’s forward pass in C++20, exposed it to Python, and streamed the output to a browser. You can run the 124M-parameter model without a GPU.
+[Source code](https://github.com/mohammadbharmal36-oss/Tensorforge) &nbsp; · &nbsp; **[Open the playground ↗](https://tensorforge-bharmal.vercel.app/)**
 
-**[Open the playground ↗](https://tensorforge-bharmal.vercel.app/)** &nbsp; · &nbsp; Try `The first computer was built to` at temperature zero, then turn it up and compare the endings.
+<a href="https://github.com/mohammadbharmal36-oss/asterindex"><img width="100%" src="./assets/asterindex.svg" alt="AsterIndex — Compare search rankings and trace answers to sources." /></a>
 
-### [AsterIndex](https://github.com/mohammadbharmal36-oss/asterindex)  ·  Search with citations
+[Source code](https://github.com/mohammadbharmal36-oss/asterindex) &nbsp; · &nbsp; **[Run a sample search ↗](https://asterindex.vercel.app/?q=how+do+spiders+visit+websites&mode=rerank)**
 
-A search lab where you can compare keyword matching and semantic search on the same documents. Follow the citations in each generated answer back to the source.
+<a href="https://github.com/mohammadbharmal36-oss/Distributed-KV-store"><img width="100%" src="./assets/distributed-kv-store.svg" alt="Distributed Key-Value Store — Explore crash recovery and replication across nodes." /></a>
 
-**[Run a sample search ↗](https://asterindex.vercel.app/?q=how+do+spiders+visit+websites&mode=rerank)** &nbsp; · &nbsp; Switch ranking modes and see which pages move up.
-
-### [Distributed Key-Value Store](https://github.com/mohammadbharmal36-oss/Distributed-KV-store)  ·  Storage and replication
-
-I built this C++20 project to study how databases recover from crashes and coordinate writes across machines. It includes a write-ahead log, snapshots, primary–replica replication, and a Raft cluster mode.
-
-**[Explore the implementation →](https://github.com/mohammadbharmal36-oss/Distributed-KV-store#readme)** &nbsp; · &nbsp; Runs on Linux and WSL2.
+[Source code](https://github.com/mohammadbharmal36-oss/Distributed-KV-store) &nbsp; · &nbsp; **[Explore the implementation →](https://github.com/mohammadbharmal36-oss/Distributed-KV-store#readme)**
 
 ---
 

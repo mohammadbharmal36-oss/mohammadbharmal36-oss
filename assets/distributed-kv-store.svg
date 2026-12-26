@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="920" height="184">
+<defs><radialGradient id="bg" cx="88%" cy="50%" r="80%"><stop stop-color="#6cbaff" stop-opacity=".18"/><stop offset="1" stop-color="#080f21" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#6cbaff" opacity=".25"/></pattern>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+<g id="icon" fill="none" stroke="#6cbaff" stroke-width="2.5" stroke-linejoin="round"><path d="M0 92l62 -28 62 28 -62 28Z" fill="#131d40"/><path d="M0 61l62 -28 62 28 -62 28Z" fill="#131d40"/><path d="M0 30l62 -28 62 28 -62 28Z" fill="#131d40"/><path d="M62 58v62" stroke-dasharray="4 5"/></g></defs>
+<rect x="1" y="1" width="918" height="182" rx="20" fill="#090f22" stroke="#6cbaff" stroke-opacity=".65" stroke-width="2"/>
+<rect width="920" height="184" rx="20" fill="url(#bg)"/><rect x="690" width="228" height="180" rx="20" fill="url(#dots)"/>
+<g transform="translate(742 32)" xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="#icon" filter="url(#glow)"/><use xlink:href="#icon"/></g>
+<path d="M1 56V128" stroke="#6cbaff" stroke-width="6"/>
+<text x="36" y="43" font-family="monospace" font-size="18" letter-spacing="2" fill="#6cbaff">03  /  STORAGE   /   C++20 + RAFT</text>
+<g font-family="Arial,sans-serif"><text x="34" y="100" font-size="41" font-weight="bold" fill="#fafaff">Distributed Key-Value Store</text>
+<text x="36" y="146" font-size="24" fill="#cdd6f3">Explore crash recovery and replication across nodes.</text></g></svg>

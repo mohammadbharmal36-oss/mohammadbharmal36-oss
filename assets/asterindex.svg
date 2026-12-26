@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="920" height="184">
+<defs><radialGradient id="bg" cx="88%" cy="50%" r="80%"><stop stop-color="#c39aff" stop-opacity=".18"/><stop offset="1" stop-color="#080f21" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#c39aff" opacity=".25"/></pattern>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+<g id="icon" fill="none" stroke="#c39aff" stroke-width="2.5" stroke-linejoin="round"><circle cx="52" cy="49" r="46"/><path d="M85 82L123 120M25 54L45 30L68 62L81 42"/><circle cx="25" cy="54" r="4" fill="#c39aff"/><circle cx="45" cy="30" r="4" fill="#c39aff"/><circle cx="68" cy="62" r="4" fill="#c39aff"/><circle cx="81" cy="42" r="4" fill="#c39aff"/></g></defs>
+<rect x="1" y="1" width="918" height="182" rx="20" fill="#090f22" stroke="#c39aff" stroke-opacity=".65" stroke-width="2"/>
+<rect width="920" height="184" rx="20" fill="url(#bg)"/><rect x="690" width="228" height="180" rx="20" fill="url(#dots)"/>
+<g transform="translate(742 32)" xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="#icon" filter="url(#glow)"/><use xlink:href="#icon"/></g>
+<path d="M1 56V128" stroke="#c39aff" stroke-width="6"/>
+<text x="36" y="43" font-family="monospace" font-size="18" letter-spacing="2" fill="#c39aff">02  /  SEARCH   /   SEMANTIC + KEYWORD</text>
+<g font-family="Arial,sans-serif"><text x="34" y="100" font-size="41" font-weight="bold" fill="#fafaff">AsterIndex</text>
+<text x="36" y="146" font-size="24" fill="#cdd6f3">Compare search rankings and trace answers to sources.</text></g></svg>
