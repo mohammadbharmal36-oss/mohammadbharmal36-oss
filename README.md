@@ -18,12 +18,9 @@ I build software to explore what happens between a request and a response. How d
 
 [Source code](https://github.com/mohammadbharmal36-oss/Distributed-KV-store) &nbsp; · &nbsp; **[Explore the implementation →](https://github.com/mohammadbharmal36-oss/Distributed-KV-store#readme)**
 
----
+## ⚡ Tools I use
 
-<p align="center">
-  <strong>Tools I use</strong><br/><br/>
-  <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&amp;theme=dark" alt="C++, Python, TypeScript, JavaScript, HTML and CSS" width="290"/>
-</p>
+<img width="100%" src="./assets/tools.svg" alt="C++, Python, TypeScript, JavaScript, HTML and CSS" />
 
 <p align="center">
   Interested in inference, search, or distributed systems? I’d love to compare notes.<br/>
