@@ -5,12 +5,11 @@
 @media(prefers-reduced-motion:no-preference){.lit{animation:shine 7s infinite ease-in-out}@keyframes shine{0%,22%,100%{filter:brightness(1)}11%{filter:brightness(1.8)}}}</style>
 <rect width="1100" height="396" rx="18" fill="url(#bg)"/>
 <path d="M35 125H1065" stroke="url(#light)" opacity=".5"/>
-<text x="118" y="62" text-anchor="middle" class="num">461</text><text x="118" y="95" text-anchor="middle">Contributions</text>
-<text x="334" y="62" text-anchor="middle" class="num">7</text><text x="334" y="95" text-anchor="middle">Public repos</text>
-<text x="550" y="62" text-anchor="middle" class="num">111</text><text x="550" y="95" text-anchor="middle">Active days</text>
-<text x="766" y="62" text-anchor="middle" class="num">4d</text><text x="766" y="95" text-anchor="middle">Current streak</text>
+<text x="118" y="62" text-anchor="middle" class="num">469</text><text x="118" y="95" text-anchor="middle">Contributions</text>
+<text x="334" y="62" text-anchor="middle" class="num">8</text><text x="334" y="95" text-anchor="middle">Public repos</text>
+<text x="550" y="62" text-anchor="middle" class="num">112</text><text x="550" y="95" text-anchor="middle">Active days</text>
+<text x="766" y="62" text-anchor="middle" class="num">5d</text><text x="766" y="95" text-anchor="middle">Current streak</text>
 <text x="982" y="62" text-anchor="middle" class="num">43d</text><text x="982" y="95" text-anchor="middle">Best streak</text>
-<rect x="72" y="197" width="15" height="15" rx="4" fill="#232947" />
 <rect x="72" y="216" width="15" height="15" rx="4" fill="#232947" />
 <rect x="72" y="235" width="15" height="15" rx="4" fill="#232947" />
 <text x="72" y="164">Jan</text>
@@ -389,8 +388,9 @@
 <rect x="1041" y="273" width="15" height="15" rx="4" fill="#5444ae" class="lit" style="animation-delay:-0.9s"/>
 <rect x="1041" y="292" width="15" height="15" rx="4" fill="#52f4dc" class="lit" style="animation-delay:-0.9s"/>
 <rect x="1060" y="178" width="15" height="15" rx="4" fill="#5444ae" class="lit" style="animation-delay:-0.8s"/>
-<rect x="1060" y="197" width="15" height="15" rx="4" fill="#5444ae" class="lit" style="animation-delay:-0.8s"/>
-<text x="35" y="362">365 days   ·   29 Dec 2025 – 28 Dec 2026</text><text x="855" y="362">Less</text><text x="1020" y="362">More</text>
+<rect x="1060" y="197" width="15" height="15" rx="4" fill="#8866f8" class="lit" style="animation-delay:-0.8s"/>
+<rect x="1060" y="216" width="15" height="15" rx="4" fill="#4ca8ff" class="lit" style="animation-delay:-0.8s"/>
+<text x="35" y="362">365 days   ·   30 Dec 2025 – 29 Dec 2026</text><text x="855" y="362">Less</text><text x="1020" y="362">More</text>
 <rect x="906" y="348" width="15" height="15" rx="4" fill="#232947"/>
 <rect x="927" y="348" width="15" height="15" rx="4" fill="#5444ae"/>
 <rect x="948" y="348" width="15" height="15" rx="4" fill="#8866f8"/>
