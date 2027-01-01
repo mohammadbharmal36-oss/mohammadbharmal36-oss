@@ -18,6 +18,10 @@ I build software to explore what happens between a request and a response. How d
 
 [Source code](https://github.com/mohammadbharmal36-oss/Distributed-KV-store) &nbsp; · &nbsp; **[Explore the implementation →](https://github.com/mohammadbharmal36-oss/Distributed-KV-store#readme)**
 
+### [LifeOS](https://github.com/mohammadbharmal36-oss/LifeOS)
+
+An offline-first Android planner for tasks, habits, focus sessions and personal finances. It schedules reminders on-device and syncs through Supabase. [View screenshots](https://github.com/mohammadbharmal36-oss/LifeOS#inside-the-app) · [Download the APK](https://github.com/mohammadbharmal36-oss/LifeOS#install)
+
 ### [MintPocket](https://github.com/mohammadbharmal36-oss/MintPocket)
 
 An offline Android ledger for spending, loans and repayments. [View screenshots and installation instructions](https://github.com/mohammadbharmal36-oss/MintPocket#inside-mintpocket)
