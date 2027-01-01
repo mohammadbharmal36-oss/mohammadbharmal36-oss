@@ -18,13 +18,9 @@ I build software to explore what happens between a request and a response. How d
 
 [Source code](https://github.com/mohammadbharmal36-oss/Distributed-KV-store) &nbsp; · &nbsp; **[Explore the implementation →](https://github.com/mohammadbharmal36-oss/Distributed-KV-store#readme)**
 
-### [LifeOS](https://github.com/mohammadbharmal36-oss/LifeOS)
+<a href="https://github.com/mohammadbharmal36-oss/LifeOS"><img width="100%" src="./assets/lifeos.svg" alt="LifeOS — Plan tasks, track habits and get reminders offline." /></a>
 
-An offline-first Android planner for tasks, habits, focus sessions and personal finances. It schedules reminders on-device and syncs through Supabase. [View screenshots](https://github.com/mohammadbharmal36-oss/LifeOS#inside-the-app) · [Download the APK](https://github.com/mohammadbharmal36-oss/LifeOS#install)
-
-### [MintPocket](https://github.com/mohammadbharmal36-oss/MintPocket)
-
-An offline Android ledger for spending, loans and repayments. [View screenshots and installation instructions](https://github.com/mohammadbharmal36-oss/MintPocket#inside-mintpocket)
+[Source code](https://github.com/mohammadbharmal36-oss/LifeOS) &nbsp; · &nbsp; **[Download the APK ↗](https://github.com/mohammadbharmal36-oss/LifeOS/raw/refs/heads/main/apk/LifeOS-2.2.apk)**
 
 ## ⚡ Tools I use
 
