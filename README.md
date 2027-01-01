@@ -20,7 +20,7 @@ I build software to explore what happens between a request and a response. How d
 
 <a href="https://github.com/mohammadbharmal36-oss/LifeOS"><img width="100%" src="./assets/lifeos.svg" alt="LifeOS — Plan tasks, track habits and get reminders offline." /></a>
 
-[Source code](https://github.com/mohammadbharmal36-oss/LifeOS) &nbsp; · &nbsp; **[Download the APK ↗](https://github.com/mohammadbharmal36-oss/LifeOS/raw/refs/heads/main/apk/LifeOS-2.3.apk)**
+[Source code](https://github.com/mohammadbharmal36-oss/LifeOS) &nbsp; · &nbsp; **[Download the APK ↗](https://github.com/mohammadbharmal36-oss/LifeOS/raw/refs/heads/main/apk/LifeOS-2.3.1.apk)**
 
 ## ⚡ Tools I use
 
